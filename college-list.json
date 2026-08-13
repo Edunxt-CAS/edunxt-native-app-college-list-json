@@ -110,6 +110,14 @@
     "student_login": "https://cutm-cas.edunxt.co.in/student/login",
     "admin_login": "https://cutm-cas.edunxt.co.in/admin/login",
     "parent_login": "https://cutm-cas.edunxt.co.in/parent/login"
+  },
+  {
+    "college_name": "ANIL NEERUKONDA INSTITUTE OF TECHNOLOGY & SCIENCES",
+    "college_slug": "ANIL-NEERUKONDA-INSTITUTE-OF-TECHNOLOGY-and-SCIENCES",
+    "login_url": "https://anits-cas.edunxt.co.in/api/loginCheck",
+    "student_login": "https://anits-cas.edunxt.co.in/student/login",
+    "admin_login": "https://anits-cas.edunxt.co.in/admin/login",
+    "parent_login": "https://anits-cas.edunxt.co.in/parent/login"
   }
    
 ]
