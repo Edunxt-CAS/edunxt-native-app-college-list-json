@@ -2,10 +2,10 @@
     {
     "college_name" : "G Narayanamma Institute of Technology and Science for Women",
     "college_slug" : "G-Narayanamma-Institute-of-Technology-and-Science-for-Women",
-    "login_url" : "http://103.220.234.237/erp/api/loginCheck" ,
-    "student_login" : "http://103.220.234.237/erp/student/login", 
-    "admin_login" :  "http://103.220.234.237/erp/admin/login",
-    "parent_login" :  "http://103.220.234.237/erp/parent/login"
+    "login_url" : "https://103.220.234.237/erp/api/loginCheck" ,
+    "student_login" : "https://103.220.234.237/erp/student/login", 
+    "admin_login" :  "https://103.220.234.237/erp/admin/login",
+    "parent_login" :  "https://103.220.234.237/erp/parent/login"
     },
     {
     "college_name" : "sultan-ul-uloom college",
